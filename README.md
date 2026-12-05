@@ -1,0 +1,1 @@
+Publique index.html e config.js na raiz do repositório GitHub e importe na Vercel (preset Other). Configure os dois checkouts, vendedor e suporte em config.js. Confirme as 1.000 artes, 500 artes do plano básico, licença comercial, bônus e videoaula antes de vender. Substitua as ilustrações por amostras reais.
